@@ -1,4 +1,4 @@
-`sudo aptitude update`
+* * `sudo aptitude update`
 `sudo aptitude install fail2ban`
 `sudo cp /etc/fail2ban/jail.conf /etc/fail2ban/jail.local`
 `sudo vim /etc/fail2ban/jail.local`
