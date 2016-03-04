@@ -1,6 +1,8 @@
-* * `sudo aptitude update`
-`sudo aptitude install fail2ban`
-`sudo cp /etc/fail2ban/jail.conf /etc/fail2ban/jail.local`
+    `sudo aptitude update`
+
+    `sudo aptitude install fail2ban`
+
+    `sudo cp /etc/fail2ban/jail.conf /etc/fail2ban/jail.local`
 `sudo vim /etc/fail2ban/jail.local`
 `sudo service fail2ban restart`
 `sudo aptitude install ufw`
@@ -23,4 +25,4 @@
 `sudo aptitude update`
 `sudo aptitude upgrade`
 `sudo aptitude autoclean`
-
+*
