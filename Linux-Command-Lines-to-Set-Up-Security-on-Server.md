@@ -9,7 +9,16 @@
     sudo ufw default deny incoming
     sudo ufw default deny outgoing
     sudo ufw allow ssh
+    sudo ufw allow 53
+    sudo ufw allow 443
     sudo ufw allow 4080
+    sudo ufw allow 3000
+    sudo ufw allow out 3000
+    sudo ufw allow out 4080
+    sudo ufw allow out 443
+    sudo ufw allow out 53
+    sudo ufw allow out 22
+    sudo ufw allow out 80/udp
     sudo ufw status verbose
     sudo ufw enable
     sudo ufw status verbose
